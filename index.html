@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HUSSHASS TEL-COM WORD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#" class="logo">HUSSHASS TEL-COM WORLD</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text scroll-reveal reveal-left">
+          <p class="tag">WEB DEVELOPER</p>
+          <h1>Build Better Websites with <span>Modern Graphics</span></h1>
+          <p>
+            I design and develop fast, responsive, and attractive websites using
+            HTML, CSS, and JavaScript for businesses and personal brands.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
+          </div>
+        </div>
+
+        <div class="hero-graphic scroll-reveal reveal-right" data-delay="120">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="code-card">
+            <p>&lt;h1&gt;Hello World&lt;/h1&gt;</p>
+            <p class="line">style: modern;</p>
+            <p class="line">speed: blazing-fast;</p>
+            <p class="line">result: beautiful;</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="scroll-reveal">Services</h2>
+        <div class="cards">
+          <article class="card scroll-reveal reveal-left">
+            <h3>Website Design</h3>
+            <p>Clean and modern UI design that fits your brand identity.</p>
+          </article>
+          <article class="card scroll-reveal reveal-right" data-delay="100">
+            <h3>Frontend Development</h3>
+            <p>Responsive websites built with HTML, CSS, and JavaScript.</p>
+          </article>
+          <article class="card scroll-reveal reveal-left" data-delay="180">
+            <h3>Performance Optimization</h3>
+            <p>Improve speed, user experience, and SEO ranking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2 class="scroll-reveal">Featured Projects</h2>
+        <div class="project-grid">
+          <article class="project scroll-reveal reveal-right">
+            <h3>Business Landing Page</h3>
+            <p>High-converting landing page with call-to-action sections.</p>
+          </article>
+          <article class="project scroll-reveal reveal-left" data-delay="100">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio with smooth animations and project showcase.</p>
+          </article>
+          <article class="project scroll-reveal reveal-right" data-delay="180">
+            <h3>Product Website</h3>
+            <p>Modern product page focused on visual design and trust.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-box scroll-reveal">
+        <h2>Let’s Work Together</h2>
+        <p>Need a website with better graphics and strong performance?</p>
+        <form class="contact-form" id="contactForm" action="#" method="post">
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+          <input type="email" id="email" name="email" placeholder="Your email" required>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:hassanhussein4real@gmail.com">hassanhussein4real@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+2348039297101">+2348039297101</a></p>
+          <p><strong>Address:</strong> No 8 Maputo Street, Wuse Zone 3, Abuja.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> HUSSHASS TEL-COM WORD. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
